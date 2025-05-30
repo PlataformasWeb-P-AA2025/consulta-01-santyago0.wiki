@@ -7,7 +7,7 @@ Y el paquete que vamos a instalar es el paquete oficial de MongoDB el cuál es m
 
 ## Proceso de Instalación
 
-### 1. Importar public key.
+### 1. Importar public key
 
 > Primero instalar `gnupg` y `curl` si no están ya instalados.
 
@@ -23,7 +23,7 @@ curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | \
    --dearmor
 ```
 
-### 2. Crear el archivo de lista.
+### 2. Crear el archivo de lista
 
 Para crear este archivo ejecutar:
 
@@ -31,13 +31,13 @@ Para crear este archivo ejecutar:
 echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list
 ```
 
-### 3. Hacer un Update.
+### 3. Hacer un Update
 
 ```
 sudo apt-get update
 ```
 
-### 4. Instalar MongoDB Community Server.
+### 4. Instalar MongoDB Community Server
 
 Para la última versión ejecutar:
 
@@ -61,7 +61,7 @@ sudo apt-get install -y \
 
 # Ejecutar MongoDB Community Edition
 
-### 1. Ejecutar MongoDB.
+### 1. Ejecutar MongoDB
 
 Usando el siguiente comando iniciamos el servicio de mongog:
 
@@ -79,26 +79,31 @@ Ejecutamos el siguiente comando y después volvemos a ejecutar el primer comando
 sudo systemctl daemon-reload
 ```
 
-### 2. Para verificar si MongoDB se ha iniciado correctamente ejecutamos.
+### 2. Para verificar si MongoDB se ha iniciado correctamente ejecutamos
 
 ```
 sudo systemctl status mongod
 ```
 
-### 3. Detener MongoDB.
+### 3. Detener MongoDB
 
 ```
 sudo systemctl stop mongod
 ```
 
-### 4. Reiniciar MongoDB.
+### 4. Reiniciar MongoDB
 
 ```
 sudo systemctl restart mongod
 ```
 
-### 5. Empezar a usar MongoDB.
+### 5. Empezar a usar MongoDB
 
 ```
 mongosh
 ```
+
+# Bibliografía
+
+Install MongoDB community edition on Ubuntu. (n.d.). Mongodb.com. Retrieved May 30, 2025, from https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
+
