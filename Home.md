@@ -31,11 +31,17 @@ Para crear este archivo ejecutar:
 echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list
 ```
 
+![image](https://github.com/user-attachments/assets/9bcce292-797e-4e21-a466-e974e3efc98c)
+
+
 ### 3. Hacer un Update
 
 ```
 sudo apt-get update
 ```
+
+![image](https://github.com/user-attachments/assets/4f0a2c16-e2a7-4952-ae62-c2332b5f92be)
+
 
 ### 4. Instalar MongoDB Community Server
 
@@ -44,6 +50,9 @@ Para la última versión ejecutar:
 ```
 sudo apt-get install -y mongodb-org
 ```
+
+![image](https://github.com/user-attachments/assets/db6949ed-1188-4e69-8d44-57f6e964c281)
+
 
 Para una versión específica:
 
@@ -85,11 +94,17 @@ sudo systemctl daemon-reload
 sudo systemctl status mongod
 ```
 
+![image](https://github.com/user-attachments/assets/56a406f4-60d5-4aa9-a936-bb0d505fa7a1)
+
+
 ### 3. Detener MongoDB
 
 ```
 sudo systemctl stop mongod
 ```
+
+![image](https://github.com/user-attachments/assets/b3de01ea-7c23-4a00-9637-24a23dc2cca4)
+
 
 ### 4. Reiniciar MongoDB
 
@@ -102,6 +117,9 @@ sudo systemctl restart mongod
 ```
 mongosh
 ```
+
+![image](https://github.com/user-attachments/assets/76eca678-3cb1-4569-a59d-f01f57d1cce2)
+
 
 # Bibliografía
 
