@@ -121,6 +121,11 @@ mongosh
 ![image](https://github.com/user-attachments/assets/76eca678-3cb1-4569-a59d-f01f57d1cce2)
 
 
+# Creación de la base de datos - Tournaments
+
+![image](https://github.com/user-attachments/assets/38584ebc-9b14-4c59-82d3-c5e0868a4244)
+
+
 # Bibliografía
 
 Install MongoDB community edition on Ubuntu. (n.d.). Mongodb.com. Retrieved May 30, 2025, from https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
